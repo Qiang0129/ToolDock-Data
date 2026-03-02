@@ -1,5 +1,16 @@
 [
   {
+    "id": "cb7b950f-2283-479b-917e-0b824c60a131",
+    "content": "#vpn订阅链接\nhttp://8.138.152.167:39393/about?token=56ce9be4208d40790b8dd1dd59b9d532",
+    "tags": [
+      "vpn订阅链接"
+    ],
+    "pinned": false,
+    "locked": false,
+    "createdAt": 1772439375524,
+    "updatedAt": 1772439375524
+  },
+  {
     "id": "0c0b37be-ad49-4615-be8b-1c4762196fb9",
     "content": "name: Local Config\nversion: 1.0.0\nschema: v1\n\nmodels:\n  - name: GPT-5.3-Codex (Default)\n    provider: openai\n    model: gpt-5.3-codex\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n    capabilities:\n      - image_input\n    defaultCompletionOptions:\n      temperature: 0.7\n\n  - name: GPT-5.2-Codex\n    provider: openai\n    model: gpt-5.2-codex\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5\n    provider: openai\n    model: gpt-5\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5-Codex-Mini\n    provider: openai\n    model: gpt-5-codex-mini\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.1\n    provider: openai\n    model: gpt-5.1\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.1-Codex-Mini\n    provider: openai\n    model: gpt-5.1-codex-mini\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.2\n    provider: openai\n    model: gpt-5.2\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5-Codex\n    provider: openai\n    model: gpt-5-codex\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.1-Codex\n    provider: openai\n    model: gpt-5.1-codex\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.1-Codex-Max\n    provider: openai\n    model: gpt-5.1-codex-max\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\ncontext:\n  - provider: folder \n  - provider: file\n  - provider: code\n  - provider: docs\n  - provider: terminal\n  - provider: open\n  - provider: os",
     "tags": [],
