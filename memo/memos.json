@@ -1,5 +1,16 @@
 [
   {
+    "id": "0c0b37be-ad49-4615-be8b-1c4762196fb9",
+    "content": "#continue配置文件\nname: Local Config\nversion: 1.0.0\nschema: v1\n\nmodels:\n  - name: GPT-5.3-Codex (Default)\n    provider: openai\n    model: gpt-5.3-codex\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n    capabilities:\n      - image_input\n    defaultCompletionOptions:\n      temperature: 0.2\n\n  - name: GPT-5.2-Codex\n    provider: openai\n    model: gpt-5.2-codex\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5\n    provider: openai\n    model: gpt-5\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5-Codex-Mini\n    provider: openai\n    model: gpt-5-codex-mini\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.1\n    provider: openai\n    model: gpt-5.1\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.1-Codex-Mini\n    provider: openai\n    model: gpt-5.1-codex-mini\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.2\n    provider: openai\n    model: gpt-5.2\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5-Codex\n    provider: openai\n    model: gpt-5-codex\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.1-Codex\n    provider: openai\n    model: gpt-5.1-codex\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\n  - name: GPT-5.1-Codex-Max\n    provider: openai\n    model: gpt-5.1-codex-max\n    apiBase: http://127.0.0.1:8317/v1\n    apiKey: sk-codex100-local-20260302\n\ncontext:\n  - provider: code\n  - provider: docs\n  - provider: terminal\n  - provider: open\n  - provider: os",
+    "tags": [
+      "continue配置文件"
+    ],
+    "pinned": false,
+    "locked": false,
+    "createdAt": 1772433365356,
+    "updatedAt": 1772433365356
+  },
+  {
     "id": "ba9b7736-357a-45f6-8682-8336ece401a0",
     "content": "#codex面板登录密码\nhttp://127.0.0.1:8317\nmgmt-20260302-L2n9Vf7Qp4xK",
     "tags": [
