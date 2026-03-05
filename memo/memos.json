@@ -1,5 +1,16 @@
 [
   {
+    "id": "b5d66a91-53fd-4377-8371-df46715faf11",
+    "content": "#codex免费api\n079d71e4ad5c45cc9614e8edb2808233",
+    "tags": [
+      "codex免费api"
+    ],
+    "pinned": false,
+    "locked": false,
+    "createdAt": 1772710984119,
+    "updatedAt": 1772710984119
+  },
+  {
     "id": "95880c43-f88c-42e9-8599-c9b3108c7ea2",
     "content": "#Github[OAuth Apps（ToolDock）]\nClient ID：Ov23likOnP5EVwhjIUFA\nClient secrets：da9663677ab7ac7e219956e4640ff55f2985bc82",
     "tags": [
