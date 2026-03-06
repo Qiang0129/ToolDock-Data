@@ -147,8 +147,8 @@
       "cursor账号"
     ],
     "pinned": false,
-    "locked": false,
+    "locked": true,
     "createdAt": 1772783060193,
-    "updatedAt": 1772783060193
+    "updatedAt": 1772794792121
   }
 ]
