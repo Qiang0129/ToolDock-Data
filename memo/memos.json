@@ -1,5 +1,16 @@
 [
   {
+    "id": "b33c2ccd-8bcf-4cb2-8bf2-13ad415811e1",
+    "content": "#continue插件原配置\nname: Local Config version: 1.0.0 schema: v1 models: - name: gpt-5.4 provider: openai model: gpt-5.4 apiBase: https://veloera.633399.xyz/v1 apiKey: sk-xaiUeFFY0V9oK1fEYdegvrnazTAXn6hk7BncONbdBpMIkltL roles: - chat - edit - apply capabilities: - tool_use - image_input defaultCompletionOptions: temperature: 0.7 - name: gpt-5.3-codex provider: openai model: gpt-5.3-codex apiBase: https://veloera.633399.xyz/v1 apiKey: sk-xaiUeFFY0V9oK1fEYdegvrnazTAXn6hk7BncONbdBpMIkltL roles: - chat - edit - apply capabilities: - tool_use - image_input defaultCompletionOptions: temperature: 0.7 context: - provider: folder - provider: file - provider: code - provider: docs - provider: terminal - provider: open - provider: os",
+    "tags": [
+      "continue插件原配置"
+    ],
+    "pinned": false,
+    "locked": false,
+    "createdAt": 1772878800916,
+    "updatedAt": 1772878800916
+  },
+  {
     "id": "43b26001-7323-487b-a74d-a7dd24847274",
     "content": "#vscode-codex插件配置文件\nmodel = \"gpt-5.3-codex\"\nmodel_provider = \"veloera\"\nmodel_context_window = 1000000\nmodel_reasoning_effort = \"high\"\n\n[model_providers.veloera]\nname = \"veloera\"\nbase_url = \"https://veloera.633399.xyz/v1\"\nenv_key = \"VELOERA_API_KEY\"\nwire_api = \"responses\"\n\n[projects.'C:\\Users\\lab18\\Desktop']\ntrust_level = \"trusted\"\n\n[projects.'\\\\?\\C:\\Users\\lab18\\Desktop\\teeth_project\\teeDatabase']\ntrust_level = \"trusted\"\n\n[windows]\nsandbox = \"elevated\"\n完整的配置链接\nhttps://chatgpt.com/s/t_69aa4e8e4abc81919f1eb286f62b2916\n[完整配置链接](https://chatgpt.com/s/t_69aa4e8e4abc81919f1eb286f62b2916)",
     "tags": [
