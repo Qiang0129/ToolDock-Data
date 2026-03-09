@@ -61,9 +61,9 @@
       "已修课程"
     ],
     "pinned": true,
-    "locked": false,
+    "locked": true,
     "createdAt": 1772681960504,
-    "updatedAt": 1772699317465
+    "updatedAt": 1773039189651
   },
   {
     "id": "cb7b950f-2283-479b-917e-0b824c60a131",
