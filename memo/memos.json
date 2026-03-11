@@ -1,5 +1,14 @@
 [
   {
+    "id": "5ab51233-b6df-4ae1-a3ac-8143f065a19b",
+    "content": "[风帆](https://my.sailingnet.pro/zh/auth/signup?referrer=oLePOYzL)",
+    "tags": [],
+    "pinned": false,
+    "locked": false,
+    "createdAt": 1773215309972,
+    "updatedAt": 1773215309972
+  },
+  {
     "id": "b33c2ccd-8bcf-4cb2-8bf2-13ad415811e1",
     "content": "#continue插件原配置\nname: Local Config version: 1.0.0 schema: v1 models: - name: gpt-5.4 provider: openai model: gpt-5.4 apiBase: https://veloera.633399.xyz/v1 apiKey: sk-xaiUeFFY0V9oK1fEYdegvrnazTAXn6hk7BncONbdBpMIkltL roles: - chat - edit - apply capabilities: - tool_use - image_input defaultCompletionOptions: temperature: 0.7 - name: gpt-5.3-codex provider: openai model: gpt-5.3-codex apiBase: https://veloera.633399.xyz/v1 apiKey: sk-xaiUeFFY0V9oK1fEYdegvrnazTAXn6hk7BncONbdBpMIkltL roles: - chat - edit - apply capabilities: - tool_use - image_input defaultCompletionOptions: temperature: 0.7 context: - provider: folder - provider: file - provider: code - provider: docs - provider: terminal - provider: open - provider: os",
     "tags": [
